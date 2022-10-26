@@ -1,5 +1,3 @@
-# Git workflow
-
 You will need a account on [GitHub](https://github.com/) and [git](https://git-scm.com/).
 
 ## Branches and environments[](https://bratislava.github.io/docs/recipes/git-workflow#branches-and-environments)

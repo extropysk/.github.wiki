@@ -5,21 +5,25 @@ We recommended using [VS Code](https://code.visualstudio.com/) with the follow
 
 To setup vscode, open settings.json and insert following lines.
 
-The `organizeImports` will remove all unused imports, `formatDocument` will run prettier an `fixAll.eslint` will run eslint fix. The order of these commands is important.
-
 The `files.insertFinalNewline` setting will add a new line at the end of the document.
 
-```json
-"editor.codeActionsOnSave": {
-  "source.organizeImports": true,
-  "source.formatDocument": true,
-  "source.fixAll.eslint": true
-},
-"files.insertFinalNewline": true,
+The `organizeImports` will remove all unused imports, `formatDocument` will run prettier an `fixAll.eslint` will run eslint fix. The order of these commands is important.
 
-// this is optional but recommended
-"typescript.preferences.importModuleSpecifier": "project-relative",
-"files.autoSave": "onFocusChange",
+```json
+  "files.insertFinalNewline": true,
+  "editor.insertSpaces": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": true,
+    "source.formatDocument": true,
+    "source.fixAll.eslint": true
+  },
+
+  // this is optional but recommended
+  "typescript.preferences.importModuleSpecifier": "non-relative",
+  "files.autoSave": "onFocusChange",
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
 ```
 
 ## Optional extensions[](https://bratislava.github.io/docs/recipes/editor-setup#optional-extensions)
